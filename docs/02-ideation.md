@@ -1,18 +1,23 @@
 # Ideation: Defining a Research Challenge
 
+```{dropdown} Click to expand
+This section is in draft stage, might need improvement.
+```
+
 Starting a research and development (R&D) project begins with **ideation**:  
 turning broad curiosity or a vague problem into a **clear research challenge**.
 
-This stage sets the foundation for everything that follows. A well-scoped idea saves time, reduces frustration, and helps you focus on methods that are actually feasible within your timeframe.
+This stage sets the foundation for everything that follows. A well-scoped idea saves time, reduces frustration, and helps you focus on methods that are actually feasible within your timeframe. And most importantly this idea might point you in a direction for your future, first in the graduation project and later in your career.
 
 ---
 
 ## Why Ideation Matters
 
 - Prevents wasted effort on problems that are too broad or too vague.
-- Ensures alignment between research goals and available resources.
+- Ensures alignment between research goals and available resources (you have very little resources for this course!).
 - Helps identify what knowledge, skills, or data you may need to acquire.
-- Supports clearer communication with supervisors, collaborators, or stakeholders.
+- Increases the grasp of scientfic literature about the research field.
+- Supports clearer communication with your supervisors and help them support you during the course.
 
 ---
 
@@ -34,6 +39,8 @@ Here are a few practical ways to scope your project idea:
 
 - **Constraints and Boundaries**  
   Consider what is _out of scope_ (e.g. certain datasets, advanced methods you can’t yet learn in time).
+  Proprietry software
+  Advanced computational needs
 
 ---
 
@@ -42,6 +49,7 @@ Here are a few practical ways to scope your project idea:
 - Choosing a problem that is too ambitious for the available time.
 - Jumping into methods without clarifying the research question.
 - Underestimating how long it takes to acquire new data or tools.
+- Ignoring the risks and make a plan to vulnerable to risks. Eg. You might be hoping to get a dataset from Deltares to be used as your primary data but if you fail to obtain it on the 10th week and dont have any alternative plan, you will get stuck and frustrated.
 
 ---
 
@@ -50,7 +58,6 @@ Here are a few practical ways to scope your project idea:
 - [ ] I can state my research challenge in one sentence.
 - [ ] I know why this challenge is worth tackling.
 - [ ] I have identified what success looks like (outcome, deliverable).
-- [ ] I have noted the boundaries of my project.
 
 ---
 

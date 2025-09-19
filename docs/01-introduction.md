@@ -1,9 +1,9 @@
 # Introduction
 
-Research and Development (R&D) projects are not like ordinary assignments or routine work tasks.  
-They involve exploring unknowns, applying or learning new methods, and producing outcomes that are both useful and reproducible.
+Research and Development (R&D) project course is not like an ordinary course.
+You will be exploring unknowns, applying or learning new methods, and producing outcomes that are both useful and reproducible.
 
-This playbook is designed to help you navigate such projects with confidence, providing both **conceptual guidance** and **practical tools**.
+This playbook is designed to help you navigate this course by providing both **conceptual guidance** and **practical tools**.
 
 ---
 
@@ -11,14 +11,12 @@ This playbook is designed to help you navigate such projects with confidence, pr
 
 - **Uncertainty**: Outcomes are not always predictable, and setbacks are common.
 - **Learning on the fly**: You may need to acquire new methods or tools during the project itself.
-- **Limited time**: Deadlines are usually fixed, requiring careful scoping and prioritization.
+- **Limited time**: Deadline is fixed, requiring careful scoping and prioritization.
 - **Balance of research and development**: Projects combine **investigation** (exploring ideas, methods) with **execution** (building, implementing, testing).
-
----
 
 ## Purpose of This Playbook
 
-This playbook serves as a guide for the **R&D project lifecycle**:
+This playbook serves as a guide for the **R&D project course**:
 
 - From identifying a research challenge,
 - To planning and executing methods,
@@ -33,18 +31,9 @@ It introduces:
 
 ---
 
-## Who Should Use This Book
-
-- **Students**: starting their first independent R&D projects.
-- **Early-career researchers**: looking for structure in their work.
-- **Supervisors and educators**: needing a reusable framework for teaching.
-- **Practitioners**: managing R&D projects in academic or applied settings.
-
----
-
 ## How to Use This Book
 
-- If you are **new to R&D projects**, start from the beginning and follow the lifecycle.
+- **To get an overview**, start from the beginning and follow the flow.
 - If you need **specific help** (e.g. using GitHub Projects, or planning under deadlines), you can read individual chapters.
 - The **case study** illustrates common challenges, methods that may fail, and strategies to overcome obstacles.
 

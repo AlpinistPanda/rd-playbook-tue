@@ -1,4 +1,4 @@
-# Chapter 6: Scoping and Planning
+# Scoping and Planning
 
 A good plan does not eliminate uncertainty in an R&D project, but it makes the uncertainty manageable.  
 Scoping and planning ensure you work within your limits, make steady progress, and avoid last-minute crises.

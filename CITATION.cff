@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this playbook, please cite it as below."
+title: "The R&D Playbook - A Guide for the R&D Course"
+version: 0.1.0
+date-released: 2025-09-19
+authors:
+  - family-names: Balaban
+    given-names: Özgün
+    orcid: "https://orcid.org/0000-0002-7270-2058"
+    affiliation: "Eindhoven University of Technology (TU/e)"
+license: CC-BY-4.0
+repository-code: "https://github.com/ISBE-TUe/rd-playbook-tue"
+keywords:
+  - research and development
+  - project management
+  - reproducibility
+  - version control

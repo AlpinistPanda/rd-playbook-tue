@@ -4,25 +4,19 @@
 
 project:
   title: "The R&D Playbook"
-  subtitle: "From Idea to Impact in Research and Development"
+  subtitle: "A Guide for the R&D Course"
   author: "Özgün Balaban"
   license: CC-BY-4.0
   version: "0.1.0"
 
 site:
   template: book-theme
-  nav:
-    - index.md
-    - 01-introduction.md
-    - 02-ideation.md
-    - 03-scoping-planning.md
-    - 04-project-management.md
-    - 05-version-control.md
-    - 06-github-projects.md
-    - 07-reproducibility.md
-    - 08-case-study.md
-    - 09-resources.md
-    - 10-assignments.md
+  options:
+    add_index_pages: false
+
+  # Ignore README.md file in the book build
+  exclude:
+    - README.md
 
 # =====================================
 # Optional settings
@@ -31,7 +25,7 @@ site:
 # Repository info (used for "Edit on GitHub" links)
 github:
   user: "ozgunbalaban@yahoo.com"
-  repo: "rd-playbook"
+  repo: "rd-playbook-tue"
   branch: "main"
 
 # Theme options

@@ -9,8 +9,6 @@ It is a fictional but realistic example designed to illustrate typical phases, c
 
 **Title**: Evaluating Machine Learning Methods for Text Classification on Small Datasets
 
-**Team**: 2–3 researchers with limited machine learning experience.
-
 **Constraints**:
 
 - Deadline: 8 weeks.

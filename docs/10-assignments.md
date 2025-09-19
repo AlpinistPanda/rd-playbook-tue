@@ -32,7 +32,7 @@ The following exercises help you apply the concepts of this playbook to your own
 
 ## Exercise 3: Scoping and Planning
 
-For a project idea of your choice:
+For your proposal:
 
 1. Write a one-sentence problem statement.
 2. Use **MoSCoW analysis** to prioritise tasks.
