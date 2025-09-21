@@ -2,7 +2,8 @@
 
 _From Idea to Delivery in the R&D Course_
 
-The **R&D Playbook** is a practical guide for navigating the challenges of research and development (R&D) projects.  
+The **R&D Playbook** is a practical guide for navigating the challenges of research and development (R&D) project course at TU/e.
+
 The idea for this document emerged after my first meeting with a student, where it became clear that having a structured reference would help students approach their projects more confidently.  
 It combines **methods, tools, and reproducible practices** to help students move from **idea → planning → execution → results → delivery**.  
 The goal is to collect key discussion points, structure them, and make them available to all students in the course.

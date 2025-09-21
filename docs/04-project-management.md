@@ -7,9 +7,9 @@ They also require **effective project management** to ensure that ideas are tran
 
 ## Why Project Management Matters in R&D
 
-- **Time pressure**: Deadlines are usually fixed (e.g. semester schedules, funding periods).
-- **Solo projects**: Many student R&D projects are done by a single person, meaning you are both the researcher and the project manager.
-- **Uncertainty**: Methods may not work as expected, requiring flexibility.
+- **Time pressure**: Final deadline is fixed.
+- **Solo projects**: You are solo in this project, meaning you are both the researcher and the project manager.
+- **Uncertainty**: Methods/Schedules may not work as expected, requiring flexibility.
 - **Deliverables**: Clear outcomes (reports, prototypes, code) are expected regardless of challenges.
 
 ---
@@ -36,10 +36,10 @@ Project management approaches come from different traditions:
 
 For **student R&D projects with fixed deadlines and one main contributor**, a **lightweight hybrid** works best:
 
-- Define an overall plan (like Waterfall).
+- Focus on **Minimum Viable Product (MVP)** — deliver your most important goals early, refine later.
+- Start from the final week with the deliverables and define an overall plan backwards to the current week. (Waterfall)
 - Break it into small iterations (Agile mindset).
-- Track tasks on a Kanban board (GitHub Projects is ideal).
-- Focus on **Minimum Viable Product (MVP)** — deliver something functional early, refine later.
+- Track tasks on a Kanban board (GitHub Projects is a good option).
 
 ---
 
@@ -64,7 +64,7 @@ For **student R&D projects with fixed deadlines and one main contributor**, a **
 
 ## References
 
-- _The Turing Way_: [Project Design](https://the-turing-way.netlify.app/research_infrastructure/project-design.html)
+- _The Turing Way_: [Project Design](https://book.the-turing-way.org/project-design/pd-overview)
 - Royce, W. W. (1970). _Managing the Development of Large Software Systems_.
-- Schwaber, K., & Sutherland, J. (2017). _The Scrum Guide_.
+- Schwaber, K., & Sutherland, J. (2017). [_The Scrum Guide_](https://scrumguides.org).
 - Anderson, D. J. (2010). _Kanban: Successful Evolutionary Change for Your Technology Business_.

@@ -1,4 +1,4 @@
-# Chapter 8: Case Study – A Dummy R&D Project
+# Case Study – A Dummy R&D Project
 
 To bring together the ideas from previous chapters, this case study walks through a complete R&D project lifecycle.  
 It is a fictional but realistic example designed to illustrate typical phases, challenges, and management techniques.

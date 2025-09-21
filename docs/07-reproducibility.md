@@ -1,4 +1,4 @@
-# Chapter 7: Reproducibility and Documentation
+# Reproducibility and Documentation
 
 In research and development, your work is only as valuable as it is reproducible.  
 Reproducibility means that someone else — or even you in six months — can repeat your steps and reach the same results.

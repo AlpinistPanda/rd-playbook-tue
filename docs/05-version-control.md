@@ -1,4 +1,4 @@
-# Chapter 4: Version Control with Git and GitHub
+# Version Control with Git and GitHub
 
 Version control is the backbone of modern software and research workflows.
 It helps you track changes, collaborate, and avoid the problem of having many versions of the same file.
@@ -14,7 +14,11 @@ With Git and GitHub, you can work reproducibly, roll back mistakes, and share yo
 - **Transparency**: Make your process visible and auditable.
 
 ```{note}
-You can use Git for any text-based artefact: code, notebooks, Markdown notes, small configuration files, and small datasets. For large files, consider Git LFS or data repositories.
+You can use Git for any text-based artefact: code, notebooks, Markdown notes, small configuration files, and small datasets.
+
+Git cannot look into binary files (Powerpoint, Word, image files etc.) and see the changes in the files. Most of the proprietry files used by modern software have their own versioning system. However, by creating habit of documentation along with metadata, you can keep track of changes in your data.
+
+For large files, consider Git LFS or data repositories.
 ```
 
 ---
@@ -32,7 +36,18 @@ You can use Git for any text-based artefact: code, notebooks, Markdown notes, sm
 
 ---
 
-## Set up Git identity
+## Working with Git
+
+For version control there are many different software that can be used, most famous are git and mercurial. Git is the most used version control. Git can handle the local versioning of your files. Whereas you can use Github or Gitlab to store and share files online.
+
+Let's start with handling files in the local computer (your laptop):
+
+Working with Git for version control requires at least some basic experience working with the command line. Modern IDEs come with integrated git solution which can help use git in a graphical way. In this part I will show VSCode IDE.
+
+First step is installing git in your system.
+You can download and install git from this link. [Git](https://git-scm.com)
+
+You need to set your identity for git to know who makes changes in the files for that repository(folder).
 
 Set your global identity once on your machine:
 

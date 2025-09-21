@@ -1,4 +1,4 @@
-# Chapter 5: Managing Projects with GitHub Projects
+# Managing Projects with GitHub Projects
 
 GitHub is not only for version control.  
 It also provides tools to manage tasks, track progress, and organise work.  

@@ -1,4 +1,4 @@
-# Chapter 9: Resources
+# Resources
 
 This chapter lists books, guides, and tutorials that provide deeper insights into the topics covered in this playbook.  
 It is not exhaustive, but offers reliable entry points for further learning.
