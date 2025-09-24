@@ -4,6 +4,10 @@ _From Idea to Delivery in the R&D Course_
 
 The **R&D Playbook** is a practical guide for navigating the challenges of research and development (R&D) project course at TU/e.
 
+```{warning} Warning!!
+This playbook is in draft stage, it needs improvements, be critical on the content!
+```
+
 The idea for this document emerged after my first meeting with a student, where it became clear that having a structured reference would help students approach their projects more confidently.  
 It combines **methods, tools, and reproducible practices** to help students move from **idea → planning → execution → results → delivery**.  
 The goal is to collect key discussion points, structure them, and make them available to all students in the course.
@@ -11,16 +15,14 @@ The goal is to collect key discussion points, structure them, and make them avai
 This document is an **unofficial help text**: it is not part of the formal course material, but it can guide students in scoping, planning, executing, and documenting their projects.  
 You are welcome to use it as a guidebook, and the content is open to suggestions. Contributions or improvements can be proposed directly through the [GitHub repository](https://github.com/ISBE-TUe/rd-playbook-tue).
 
-The playbook is also inspired by [The Turing Way](https://the-turing-way.netlify.app/),  
-a community-led guide to reproducible, ethical, and collaborative data science.  
+The playbook is heavily inspired by [The Turing Way](https://the-turing-way.netlify.app/),  
+a community-led guide to reproducible, ethical, and collaborative data science.
 Like _The Turing Way_, this document aims to make best practices more **accessible and practical** for early-career researchers and students. However, The Turing Way is quite extensive resource. Therefore, for a fresh researcher that is not aware of the best practices it can be hard to access the information. This content creates a similar but redacted guide that is shaped specifically with the **TU/e R&D course in mind**.
 
-````markdown
-```{admonition} Disclaimer
-This content expresses my own view and is not official TU/e course material.
-Take it with a grain of salt and combine it with feedback from your supervisor.
+```{warning} Disclaimer
+This content expresses my own view and is not an official TU/e course material.\
+Take it with a grain of salt and combine it with the feedback from your supervisor.
 ```
-````
 
 In this course, students work individually on an R&D project for 16 weeks and deliver a final presentation.
 Because the projects are individual, this version of the playbook focuses on **solo project workflows**.

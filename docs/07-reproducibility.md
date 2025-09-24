@@ -1,9 +1,15 @@
-# Reproducibility and Documentation
+# Deliverables and Documentation for Communication and Reproducibility
 
-In research and development, your work is only as valuable as it is reproducible.  
-Reproducibility means that someone else — or even you in six months — can repeat your steps and reach the same results.
+```{note} 🎉 **Congratulations!**
+You’ve finished developing your R&D project — now it’s time to share your results,
+showcase your achievement, and be proud of your work!
+```
 
-Good documentation is the foundation of reproducibility.
+You finally have results that you want to **share, showcase, and be proud of**.  
+You deserve that pride — but your achievement is only meaningful if you can **successfully communicate it to others**.
+
+And because this is a scientific project, it’s not only about communication.  
+Your results must also be **reproducible** so they can be validated, trusted, and built upon for future scientific progress.
 
 ---
 
@@ -12,15 +18,23 @@ Good documentation is the foundation of reproducibility.
 - **Trust**: Others can validate your results.
 - **Efficiency**: Saves you from repeating mistakes or forgetting steps.
 - **Collaboration**: Supervisors, collaborators, and future students can build on your work.
+- **Visibility**: Clear papers and presentations communicate your contribution.
+- **Career value**: Deliverables showcase your technical and scientific maturity.
 - **Open Science**: Supports FAIR principles (Findable, Accessible, Interoperable, Reusable).
 
 ---
 
-## Levels of Reproducibility
+## Deliverables in R&D Projects
 
-1. **Repeatability** – you can run your own work again with the same code/data.
-2. **Reproducibility** – others can run your work with your shared code/data.
-3. **Replicability** – others can reach similar conclusions with different data or methods.
+R&D project course expect two key deliverables:
+
+1. **A scientific paper** – communicates your methods, results, and conclusions.
+2. **Presentations** – communicates your work to an audience in a concise, visual form.
+
+Both deliverables serve two purposes:
+
+- **Communication**: making your contribution visible and accessible. Also, midterm presentation allows to get feedback.
+- **Reproducibility**: documenting your workflow and results.
 
 ---
 
@@ -33,6 +47,44 @@ Good documentation is the foundation of reproducibility.
 - **Weekly log**: Short notes on progress, problems, and decisions.
 
 ---
+
+## Deliverable 1: Scientific Paper
+
+- Written usually in **Word**, **LaTeX**, or **Markdown/Quarto**.
+- Should include:
+  - Problem statement and objectives.
+  - Methods and data sources.
+  - Results and discussion.
+  - References and acknowledgements.
+
+**Best practice:** write in plain-text formats (Markdown or LaTeX) for easier version control, then export to PDF or Word for submission.
+
+Tools:
+
+- **Overleaf** (LaTeX online editor).
+- **Quarto** (Markdown + reproducible workflows).
+- **Pandoc** (convert between formats).
+
+The scientific paper is both a record of reproducibility **and a showcase of achievement**.  
+Think of it as a **story of your work**, told to your peers.
+
+---
+
+## Deliverable 2: Presentation
+
+- Typically slides (PowerPoint, Keynote).
+- Prefer reproducible formats:
+  - **Reveal.js**, **Sli.dev**, or **Marp** (presentations from Markdown).
+  - **Quarto** (Markdown → HTML or PDF slides).
+
+**Contents of a research presentation**:
+
+- Introduction and research question.
+- Methods and data.
+- Key results (with visuals).
+- Conclusions and next steps.
+
+A presentation is not only for evaluation — it is your chance to **communicate clearly, inspire your audience, and be proud of your technical achievement**.
 
 ## Tools for Reproducibility
 

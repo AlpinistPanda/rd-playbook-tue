@@ -1,9 +1,5 @@
 # Ideation: Defining a Research Challenge
 
-```{dropdown} Click to expand
-This section is in draft stage, might need improvement.
-```
-
 Starting a research and development (R&D) project begins with **ideation**:  
 turning broad curiosity or a vague problem into a **clear research challenge**.
 

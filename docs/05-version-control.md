@@ -199,6 +199,43 @@ git push
 git push -u origin <branch>  # set upstream for a new branch
 ```
 
+## Working in a Version-Control-Friendly Way
+
+Not all data and documents are equally suitable for version control.  
+Proprietary formats such as **Word**, **PowerPoint**, or even certain **GIS project files** are binary, meaning Git cannot show the actual changes between versions. You will only see large opaque files with no clear history of what changed.
+
+Microsoft Word, for example, has its own _track changes_ system, but that works only inside Word. It cannot integrate seamlessly with Git or allow code-like versioning and collaboration.
+
+### Prefer Open, Text-Based Formats
+
+To fully benefit from version control, it is best to use **plain-text formats**. These allow Git to store the document as text and show changes line by line.
+
+- **LaTeX** is one option for scientific documents. It is powerful but has a steep learning curve and can be complex to set up.
+- **Markdown (MD)** is a lightweight and accessible alternative. Markdown files are easy to write, portable, and widely supported. They can be turned into websites, documents, or presentations.
+
+### Tools for Writing in Markdown
+
+You can create and edit Markdown with any text editor, but some tools make the workflow easier:
+
+- **Your IDE or Code Editor** (VS Code, PyCharm, etc.) – most have Markdown preview and formatting support.
+- **Obsidian** – popular for documentation and personal knowledge management, with live preview and plugin support.
+- **Typora** – a minimalistic editor that shows rendered Markdown as you type.
+
+### From Markdown to Presentations and Documents
+
+Markdown is not limited to text notes. You can transform it into high-quality presentations or scientific papers:
+
+- **Quarto** – unified publishing system for reports, papers, blogs, and slides.
+- **Reveal.js**, **Sli.dev**, or **Marp** – convert Markdown into stylish presentations.
+- **Pandoc** – a universal converter (e.g., MD → PDF, DOCX, HTML).
+
+### Guidelines
+
+- Keep documentation in Markdown for easy version tracking.
+- Convert only at the last step (to PDF, Word, or slides) if required for submission.
+- Use small, modular files (e.g., `introduction.md`, `methods.md`) rather than a single giant file.
+- Store binary files (Word, PowerPoint, GIS layers) only when necessary, and avoid frequent commits to them.
+
 ---
 
 ## Troubleshooting
