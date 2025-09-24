@@ -3,6 +3,10 @@
 To bring together the ideas from previous chapters, this case study walks through a complete R&D project lifecycle.  
 It is a fictional but realistic example designed to illustrate typical phases, challenges, and management techniques.
 
+```{warning} Warning!!
+This section is created to scaffold the case study example that can reflect the whole period, but it is not even in the draft stage!!/ Ignore this part, until it is improved!!
+```
+
 ---
 
 ## Project Scenario
