@@ -63,6 +63,4 @@ Here are a few practical ways to scope your project idea:
 
 ## References
 
-- _The Turing Way_: [Guide for Project Design](https://the-turing-way.netlify.app/research_infrastructure/project-design.html)
-- Booth, W. C., Colomb, G. G., & Williams, J. M. (2008). _The Craft of Research_.
-- Saunders, M., Lewis, P., & Thornhill, A. (2019). _Research Methods for Business Students_.
+- _The Turing Way_: [Project Design](https://book.the-turing-way.org/project-design/pd-overview)

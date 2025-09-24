@@ -7,18 +7,9 @@ It is not exhaustive, but offers reliable entry points for further learning.
 
 ## Research and Project Design
 
-- Booth, W. C., Colomb, G. G., & Williams, J. M. (2008). _The Craft of Research_.
-- Saunders, M., Lewis, P., & Thornhill, A. (2019). _Research Methods for Business Students_.
-- PMI (2021). _A Guide to the Project Management Body of Knowledge (PMBOK Guide)_.
-- Cohn, M. (2005). _Agile Estimating and Planning_.
-
 ---
 
 ## Project Management and Agile
-
-- Royce, W. W. (1970). _Managing the Development of Large Software Systems_.
-- Schwaber, K., & Sutherland, J. (2017). _The Scrum Guide_.
-- Anderson, D. J. (2010). _Kanban: Successful Evolutionary Change for Your Technology Business_.
 
 ---
 

@@ -92,6 +92,4 @@ Scoping and planning ensure you work within your limits, make steady progress, a
 
 ## References
 
-- The Turing Way: [Project Design](https://the-turing-way.netlify.app/research_infrastructure/project-design.html)
-- PMI: _A Guide to the Project Management Body of Knowledge (PMBOK Guide)_
-- Cohn, M. (2005). _Agile Estimating and Planning_
+- _The Turing Way_: [Project Design](https://book.the-turing-way.org/project-design/pd-overview)

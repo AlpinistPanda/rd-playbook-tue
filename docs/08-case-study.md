@@ -11,7 +11,7 @@ It is a fictional but realistic example designed to illustrate typical phases, c
 
 **Constraints**:
 
-- Deadline: 8 weeks.
+- Deadline: 18 weeks.
 - Limited computational resources (laptops, free cloud tier).
 - Requirement to document results and deliver a reproducible workflow.
 
@@ -37,10 +37,10 @@ It is a fictional but realistic example designed to illustrate typical phases, c
 
 - **Milestones**:
 
-  - Week 2: Dataset cleaned.
-  - Week 4: Algorithm A tested.
-  - Week 6: Algorithm B tested.
-  - Week 8: Report + reproducibility package.
+  - Week 6: Dataset cleaned.
+  - Week 14: Algorithm A tested.
+  - Week 16: Algorithm B tested.
+  - Week 18: Report + reproducibility package.
 
 - **Tools**:
   - GitHub Project board with _To Do_, _In Progress_, _Done_.
@@ -51,11 +51,11 @@ It is a fictional but realistic example designed to illustrate typical phases, c
 
 ## Phase 3: Execution
 
-- Week 1–2: Data preprocessing attempted. First script failed due to inconsistent text encoding. Logged in project notes.
-- Week 2: Adjusted preprocessing method → dataset ready.
-- Week 3–4: Algorithm A implemented. Accuracy low, but provided baseline.
-- Week 5–6: Algorithm B tested. Accuracy improved. Preprocessing script reused successfully.
-- Week 7: Attempted Algorithm C but ran out of time. Marked as “Could have”.
+- Week 4–5: Data preprocessing attempted. First script failed due to inconsistent text encoding. Logged in project notes.
+- Week 5-7: Adjusted preprocessing method → dataset ready.
+- Week 7–10: Algorithm A implemented. Accuracy low, but provided baseline.
+- Week 10–12: Algorithm B tested. Accuracy improved. Preprocessing script reused successfully.
+- Week 13: Attempted Algorithm C but ran out of time. Marked as “Could have”.
 
 ---
 
